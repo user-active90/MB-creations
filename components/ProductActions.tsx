@@ -1,0 +1,1 @@
+'use client';import {useCart} from './CartProvider';export default function ProductActions({product,disabled}:{product:{_id:string;name:string;price:number;image:string};disabled:boolean}){const {add}=useCart();return <button className="btn" disabled={disabled} onClick={()=>add(product)}>{disabled?'Out of stock':'Add to bag'}</button>}
